@@ -1,0 +1,3156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JBISMS Your Trusted SMS Solutions Partner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #060b18;
+        --navy-2: #0a1233;
+        --navy-3: #101b45;
+        --white: #ffffff;
+        --off-white: #f5f7fc;
+        --ink: #0b1220;
+        --slate: #5b6684;
+        --mist: #94a0c2;
+        --mist-dim: #5d6890;
+        --cyan: #22d3ee;
+        --cyan-2: #5eeaff;
+        --violet: #7c6cff;
+        --violet-2: #a78bfa;
+        --green: #34d399;
+        --amber: #fbbf24;
+        --border-dark: rgba(255, 255, 255, 0.09);
+        --border-dark-2: rgba(255, 255, 255, 0.14);
+        --border-light: rgba(11, 18, 32, 0.09);
+        --r-xl: 28px;
+        --r-lg: 22px;
+        --r-md: 16px;
+        --r-sm: 10px;
+        --container: 1440px;
+        --font-display: "Space Grotesk", sans-serif;
+        --font-body: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--font-body);
+        background: var(--white);
+        color: var(--ink);
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button {
+        font-family: inherit;
+        cursor: pointer;
+        border: none;
+        background: none;
+      }
+      ul {
+        list-style: none;
+      }
+
+      .wrap {
+        max-width: var(--container);
+        margin: 0 auto;
+        padding: 0 48px;
+      }
+      @media (max-width: 900px) {
+        .wrap {
+          padding: 0 24px;
+        }
+      }
+
+      section {
+        position: relative;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--font-display);
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+
+      .eyebrow {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 500;
+      }
+      .eyebrow::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--cyan);
+        box-shadow: 0 0 10px var(--cyan);
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 15px 28px;
+        border-radius: var(--r-sm);
+        font-weight: 600;
+        font-size: 15px;
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease,
+          background 0.25s ease,
+          border-color 0.25s ease;
+        white-space: nowrap;
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, var(--cyan) 0%, var(--violet) 130%);
+        color: var(--navy);
+        box-shadow: 0 8px 24px -8px rgba(34, 211, 238, 0.55);
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 30px -8px rgba(34, 211, 238, 0.65);
+      }
+      .btn-ghost-dark {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid var(--border-dark-2);
+        color: var(--white);
+        backdrop-filter: blur(6px);
+      }
+      .btn-ghost-dark:hover {
+        background: rgba(255, 255, 255, 0.09);
+        border-color: rgba(255, 255, 255, 0.28);
+      }
+      .btn-ghost-light {
+        background: rgba(11, 18, 32, 0.03);
+        border: 1px solid var(--border-light);
+        color: var(--ink);
+      }
+      .btn-ghost-light:hover {
+        background: rgba(11, 18, 32, 0.06);
+      }
+      .btn-light {
+        background: var(--white);
+        color: var(--navy);
+      }
+      .btn-light:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.35);
+      }
+
+      /* ===== reveal ===== */
+      .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.8s cubic-bezier(0.16, 0.8, 0.3, 1),
+          transform 0.8s cubic-bezier(0.16, 0.8, 0.3, 1);
+      }
+      .reveal.in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* ===== NAV ===== */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 200;
+        padding: 18px 0;
+        transition:
+          background 0.35s ease,
+          border-color 0.35s ease,
+          padding 0.35s ease;
+        border-bottom: 1px solid transparent;
+      }
+      header.scrolled {
+        background: linear-gradient(
+          120deg,
+          rgba(10, 18, 51, 0.85) 0%,
+          rgba(19, 28, 82, 0.82) 55%,
+          rgba(27, 33, 102, 0.85) 100%
+        );
+        backdrop-filter: blur(16px) saturate(160%);
+        border-bottom: 1px solid var(--border-dark-2);
+        box-shadow: 0 12px 40px -20px rgba(34, 211, 238, 0.15);
+        padding: 13px 0;
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 19px;
+        color: var(--white);
+        letter-spacing: -0.01em;
+      }
+      .logo .mark {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, var(--cyan), var(--violet));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 18px -2px rgba(34, 211, 238, 0.6);
+        overflow: hidden;
+        flex-shrink: 0;
+        padding: 3px;
+      }
+      .logo .mark img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: 7px;
+      }
+      .nav-links {
+        display: flex;
+        gap: 36px;
+        align-items: center;
+      }
+      .nav-links a {
+        font-size: 14.5px;
+        font-weight: 500;
+        color: var(--mist);
+        transition: color 0.2s ease;
+        position: relative;
+      }
+      .nav-links a:hover {
+        color: var(--white);
+      }
+      .nav-cta {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .nav-cta .btn {
+        padding: 11px 20px;
+        font-size: 14px;
+      }
+      .nav-mobile-toggle {
+        display: none;
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border-dark-2);
+        flex-shrink: 0;
+        position: relative;
+        z-index: 220;
+        transition:
+          background 0.3s ease,
+          border-color 0.3s ease;
+      }
+      .nav-mobile-toggle.active {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.3);
+      }
+      .nav-mobile-toggle span {
+        display: block;
+        position: absolute;
+        left: 10px;
+        width: 20px;
+        height: 2px;
+        background: var(--white);
+        border-radius: 2px;
+        transition:
+          top 0.28s cubic-bezier(0.4, 0, 0.2, 1) 0.12s,
+          transform 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+          opacity 0.18s ease;
+      }
+      .nav-mobile-toggle span:nth-child(1) {
+        top: 14px;
+      }
+      .nav-mobile-toggle span:nth-child(2) {
+        top: 20px;
+      }
+      .nav-mobile-toggle span:nth-child(3) {
+        top: 26px;
+      }
+      .nav-mobile-toggle.active span {
+        transition:
+          top 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+          transform 0.28s cubic-bezier(0.4, 0, 0.2, 1) 0.12s,
+          opacity 0.12s ease;
+      }
+      .nav-mobile-toggle.active span:nth-child(1) {
+        top: 20px;
+        transform: rotate(45deg);
+      }
+      .nav-mobile-toggle.active span:nth-child(2) {
+        opacity: 0;
+        transform: scale(0);
+      }
+      .nav-mobile-toggle.active span:nth-child(3) {
+        top: 20px;
+        transform: rotate(-45deg);
+      }
+
+      .mobile-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 78%;
+        max-width: 340px;
+        background: rgba(6, 11, 24, 0.98);
+        backdrop-filter: blur(18px);
+        border-left: 1px solid var(--border-dark-2);
+        z-index: 210;
+        padding: 28px 32px 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        transform: translateX(100%);
+        transition: transform 0.45s cubic-bezier(0.19, 1, 0.22, 1);
+        will-change: transform;
+        box-shadow: -30px 0 60px -20px rgba(0, 0, 0, 0.5);
+      }
+      .mobile-menu.open {
+        transform: translateX(0);
+      }
+      .mm-head {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 56px;
+      }
+      .mm-close {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border-dark-2);
+        color: var(--white);
+        transition:
+          background 0.2s ease,
+          border-color 0.2s ease,
+          transform 0.2s ease;
+      }
+      .mm-close:hover {
+        background: rgba(255, 255, 255, 0.12);
+        border-color: rgba(255, 255, 255, 0.3);
+      }
+      .mm-close:active {
+        transform: scale(0.92);
+      }
+      .mm-close svg {
+        width: 16px;
+        height: 16px;
+      }
+      .mobile-menu a {
+        font-size: 17px;
+        font-weight: 500;
+        color: var(--mist);
+        padding: 14px 4px;
+        border-bottom: 1px solid var(--border-dark);
+        transition: color 0.2s ease;
+        opacity: 0;
+        transform: translateX(14px);
+        transition:
+          color 0.2s ease,
+          opacity 0.4s ease,
+          transform 0.4s ease;
+      }
+      .mobile-menu.open a {
+        opacity: 1;
+        transform: translateX(0);
+      }
+      .mobile-menu.open a:nth-child(2) {
+        transition-delay: 0.08s;
+      }
+      .mobile-menu.open a:nth-child(3) {
+        transition-delay: 0.13s;
+      }
+      .mobile-menu.open a:nth-child(4) {
+        transition-delay: 0.18s;
+      }
+      .mobile-menu.open a:nth-child(5) {
+        transition-delay: 0.23s;
+      }
+      .mobile-menu.open a:nth-child(6) {
+        transition-delay: 0.28s;
+      }
+      .mobile-menu a:hover {
+        color: var(--white);
+      }
+      .mobile-menu .mm-ctas {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 26px;
+        opacity: 0;
+        transform: translateY(10px);
+        transition:
+          opacity 0.4s ease 0.32s,
+          transform 0.4s ease 0.32s;
+      }
+      .mobile-menu.open .mm-ctas {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .mobile-menu .mm-ctas .btn {
+        width: 100%;
+        border-bottom: none;
+        padding: 15px 28px;
+        opacity: 1;
+        transform: none;
+      }
+      .mobile-menu .mm-ctas .btn-primary {
+        color: var(--navy) !important;
+      }
+      .mobile-menu .mm-ctas .btn-ghost-dark {
+        color: var(--white);
+      }
+
+      .menu-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(6, 11, 24, 0.6);
+        backdrop-filter: blur(2px);
+        z-index: 205;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+      }
+      .menu-overlay.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      @media (max-width: 980px) {
+        .nav-links {
+          display: none;
+        }
+        .nav-cta .btn-ghost-dark {
+          display: none;
+        }
+        .nav-cta .btn-primary {
+          display: none;
+        }
+        .nav-mobile-toggle {
+          display: flex;
+        }
+      }
+
+      /* ===== HERO ===== */
+      .hero {
+        background:
+          radial-gradient(
+            ellipse 1200px 700px at 15% -10%,
+            rgba(124, 108, 255, 0.28),
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse 1000px 800px at 100% 10%,
+            rgba(34, 211, 238, 0.16),
+            transparent 55%
+          ),
+          var(--navy);
+        padding: 172px 0 120px;
+        overflow: hidden;
+        position: relative;
+      }
+      .hero-net {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        opacity: 0.55;
+        pointer-events: none;
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.02fr 0.98fr;
+        gap: 40px;
+        align-items: center;
+        position: relative;
+        z-index: 2;
+      }
+      @media (max-width: 1080px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .hero-copy h1 {
+        font-size: clamp(40px, 5vw, 68px);
+        color: var(--white);
+        margin: 22px 0 22px;
+      }
+      .hero-copy h1 .grad {
+        background: linear-gradient(100deg, var(--cyan-2), var(--violet-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .hero-copy p.sub {
+        font-size: 18px;
+        line-height: 1.6;
+        color: var(--mist);
+        max-width: 520px;
+        margin-bottom: 36px;
+      }
+      .hero-copy .eyebrow {
+        color: var(--cyan-2);
+      }
+      .hero-ctas {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 34px;
+      }
+      @media (max-width: 640px) {
+        .hero-ctas {
+          flex-wrap: nowrap;
+          gap: 12px;
+        }
+        .hero-ctas .btn {
+          flex: 1 1 0;
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+      }
+
+      /* hero entrance animation (plays once loader clears) */
+      .hero-copy .eyebrow,
+      .hero-copy h1,
+      .hero-copy p.sub,
+      .hero-ctas,
+      .hero-copy .trust-line,
+      .hero-visual {
+        opacity: 0;
+        transform: translateY(22px);
+        transition:
+          opacity 0.8s cubic-bezier(0.16, 0.8, 0.3, 1),
+          transform 0.8s cubic-bezier(0.16, 0.8, 0.3, 1);
+      }
+      .hero.entered .hero-copy .eyebrow {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: 0.05s;
+      }
+      .hero.entered .hero-copy h1 {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: 0.15s;
+      }
+      .hero.entered .hero-copy p.sub {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: 0.28s;
+      }
+      .hero.entered .hero-ctas {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: 0.4s;
+      }
+      .hero.entered .hero-copy .trust-line {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: 0.5s;
+      }
+      .hero.entered .hero-visual {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: 0.35s;
+      }
+      .trust-line {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        font-family: var(--font-mono);
+        font-size: 12.5px;
+        color: var(--mist-dim);
+        letter-spacing: 0.02em;
+      }
+      .trust-line .dot {
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background: var(--mist-dim);
+      }
+
+      /* hero visual dashboard */
+      .hero-visual {
+        position: relative;
+        height: 560px;
+        z-index: 2;
+      }
+      .dash-card {
+        position: absolute;
+        background: linear-gradient(
+          165deg,
+          rgba(255, 255, 255, 0.07),
+          rgba(255, 255, 255, 0.02)
+        );
+        border: 1px solid var(--border-dark-2);
+        border-radius: var(--r-lg);
+        backdrop-filter: blur(18px);
+        box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.55);
+      }
+      .dash-main {
+        width: 100%;
+        max-width: 420px;
+        padding: 26px;
+        left: 0;
+        top: 20px;
+      }
+      .dash-main .label {
+        font-family: var(--font-mono);
+        font-size: 11.5px;
+        letter-spacing: 0.12em;
+        color: var(--mist-dim);
+        text-transform: uppercase;
+      }
+      .dash-main .big-num {
+        font-family: var(--font-display);
+        font-size: 40px;
+        font-weight: 700;
+        color: var(--white);
+        margin: 6px 0 18px;
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+      }
+      .dash-main .big-num .up {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        color: var(--green);
+        font-weight: 500;
+      }
+      .msg-feed {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .msg-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: rgba(255, 255, 255, 0.035);
+        border: 1px solid var(--border-dark);
+        border-radius: 12px;
+        padding: 11px 13px;
+        opacity: 0;
+        animation: msgIn 1.1s ease forwards;
+      }
+      .msg-row .ico {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(34, 211, 238, 0.12);
+        color: var(--cyan-2);
+      }
+      .msg-row .ico svg {
+        width: 14px;
+        height: 14px;
+      }
+      .msg-row .txt {
+        font-size: 12.5px;
+        color: #d7def0;
+        line-height: 1.35;
+        flex: 1;
+      }
+      .msg-row .check {
+        color: var(--green);
+        font-size: 11px;
+        font-family: var(--font-mono);
+        flex-shrink: 0;
+      }
+      @keyframes msgIn {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .float-card {
+        padding: 18px 20px;
+      }
+      .float-1 {
+        right: 0;
+        top: 0;
+        width: 200px;
+      }
+      .float-1 .fc-label {
+        font-family: var(--font-mono);
+        font-size: 10.5px;
+        color: var(--mist-dim);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      .float-1 .fc-val {
+        font-family: var(--font-display);
+        font-size: 24px;
+        color: var(--white);
+        margin-top: 4px;
+      }
+      .float-2 {
+        right: 10px;
+        bottom: 40px;
+        width: 230px;
+      }
+      .status-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 12.5px;
+        color: #c7d0e8;
+        padding: 6px 0;
+      }
+      .status-row .ok {
+        color: var(--green);
+        font-family: var(--font-mono);
+        font-size: 11px;
+      }
+
+      .signal-orbit {
+        position: absolute;
+        left: -60px;
+        bottom: -40px;
+        width: 260px;
+        height: 260px;
+        opacity: 0.9;
+      }
+
+      /* ===== TRUST STRIP ===== */
+      .trust-strip {
+        background: var(--navy-2);
+        padding: 56px 0;
+        border-top: 1px solid var(--border-dark);
+        border-bottom: 1px solid var(--border-dark);
+      }
+      .trust-strip .caption {
+        text-align: center;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--mist-dim);
+        margin-bottom: 30px;
+      }
+      .logo-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 56px;
+        flex-wrap: wrap;
+        opacity: 0.55;
+      }
+      .logo-row .lg {
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: 19px;
+        color: var(--mist);
+        letter-spacing: -0.01em;
+      }
+
+      .stats-band {
+        background: var(--navy);
+        padding: 70px 0 84px;
+      }
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1px;
+        background: var(--border-dark);
+        border: 1px solid var(--border-dark);
+        border-radius: var(--r-lg);
+        overflow: hidden;
+      }
+      .stat-cell {
+        background: var(--navy-2);
+        padding: 36px 30px;
+        text-align: center;
+      }
+      .stat-cell .num {
+        font-family: var(--font-display);
+        font-size: clamp(30px, 3.4vw, 42px);
+        color: var(--white);
+        font-weight: 700;
+      }
+      .stat-cell .num .grad {
+        background: linear-gradient(100deg, var(--cyan-2), var(--violet-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .stat-cell .lbl {
+        font-size: 13.5px;
+        color: var(--mist);
+        margin-top: 8px;
+      }
+      @media (max-width: 820px) {
+        .stats-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      /* ===== SECTION HEADERS (light) ===== */
+      .sec-light {
+        padding: 120px 0;
+      }
+      .sec-white {
+        background: var(--white);
+        padding: 120px 0;
+      }
+      .sec-head {
+        max-width: 640px;
+        margin-bottom: 56px;
+      }
+      .sec-head .eyebrow {
+        color: var(--violet);
+      }
+      .sec-head h2 {
+        font-size: clamp(30px, 3.6vw, 46px);
+        color: var(--ink);
+        margin-top: 16px;
+      }
+      .sec-head p {
+        font-size: 16.5px;
+        color: var(--slate);
+        margin-top: 16px;
+        line-height: 1.6;
+      }
+      .sec-head.on-dark h2 {
+        color: var(--white);
+      }
+      .sec-head.on-dark p {
+        color: var(--mist);
+      }
+      .sec-head.on-dark .eyebrow {
+        color: var(--cyan-2);
+      }
+      .sec-head.center {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+
+      /* ===== SOLUTIONS GRID ===== */
+      .sol-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+      @media (max-width: 980px) {
+        .sol-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 640px) {
+        .sol-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .sol-card {
+        background: var(--white);
+        border: 1px solid var(--border-light);
+        border-radius: var(--r-lg);
+        padding: 32px 28px;
+        position: relative;
+        overflow: hidden;
+        transition:
+          transform 0.35s cubic-bezier(0.16, 0.8, 0.3, 1),
+          box-shadow 0.35s ease,
+          border-color 0.35s ease;
+      }
+      .sol-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: var(--r-lg);
+        padding: 1px;
+        background: linear-gradient(135deg, var(--cyan), var(--violet));
+        -webkit-mask:
+          linear-gradient(#fff 0 0) content-box,
+          linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        opacity: 0;
+        transition: opacity 0.35s ease;
+      }
+      .sol-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 24px 48px -16px rgba(16, 27, 69, 0.16);
+      }
+      .sol-card:hover::before {
+        opacity: 1;
+      }
+      .sol-icn {
+        width: 46px;
+        height: 46px;
+        border-radius: 13px;
+        background: linear-gradient(
+          135deg,
+          rgba(34, 211, 238, 0.12),
+          rgba(124, 108, 255, 0.14)
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--violet);
+        margin-bottom: 22px;
+      }
+      .sol-icn svg {
+        width: 22px;
+        height: 22px;
+      }
+      .sol-card h3 {
+        font-size: 19px;
+        color: var(--ink);
+        margin-bottom: 10px;
+      }
+      .sol-card p {
+        font-size: 14.5px;
+        color: var(--slate);
+        line-height: 1.55;
+      }
+
+      /* ===== WHY SECTION ===== */
+      .why-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 64px;
+        align-items: center;
+      }
+      @media (max-width: 980px) {
+        .why-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+      }
+      .flow-card {
+        background: linear-gradient(165deg, var(--navy-3), var(--navy));
+        border-radius: var(--r-xl);
+        padding: 44px 32px;
+        border: 1px solid var(--border-dark);
+      }
+      .flow-steps {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .flow-node {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 16px 18px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid var(--border-dark);
+        border-radius: 14px;
+        position: relative;
+        z-index: 2;
+      }
+      .flow-node .fn-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--cyan);
+        box-shadow: 0 0 12px var(--cyan);
+        flex-shrink: 0;
+      }
+      .flow-node span {
+        font-family: var(--font-mono);
+        font-size: 13.5px;
+        color: var(--white);
+      }
+      .flow-line {
+        width: 2px;
+        height: 34px;
+        margin-left: 23px;
+        background: linear-gradient(var(--cyan), var(--violet));
+        position: relative;
+        overflow: hidden;
+      }
+      .flow-line::after {
+        content: "";
+        position: absolute;
+        left: -3px;
+        top: -100%;
+        width: 8px;
+        height: 40%;
+        background: var(--cyan-2);
+        border-radius: 4px;
+        filter: blur(1px);
+        animation: flowPulse 2.2s linear infinite;
+      }
+      @keyframes flowPulse {
+        0% {
+          top: -40%;
+        }
+        100% {
+          top: 120%;
+        }
+      }
+
+      .feat-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .feat-item {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 16px 0;
+        border-bottom: 1px solid var(--border-light);
+      }
+      .feat-item:first-child {
+        padding-top: 0;
+      }
+      .feat-item .fi-check {
+        width: 24px;
+        height: 24px;
+        border-radius: 7px;
+        flex-shrink: 0;
+        background: linear-gradient(135deg, var(--cyan), var(--violet));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .feat-item .fi-check svg {
+        width: 13px;
+        height: 13px;
+        stroke: var(--navy);
+      }
+      .feat-item span {
+        font-size: 15.5px;
+        color: var(--ink);
+        font-weight: 500;
+      }
+
+      /* ===== MISSION (editorial) ===== */
+      .mission {
+        background: var(--white);
+        padding: 130px 0;
+        position: relative;
+        overflow: hidden;
+      }
+      .mission-grid {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 70px;
+        align-items: center;
+      }
+      @media (max-width: 980px) {
+        .mission-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+      }
+      .mission-text .eyebrow {
+        color: var(--violet);
+      }
+      .mission-text h2 {
+        font-size: clamp(32px, 3.8vw, 50px);
+        margin: 18px 0 22px;
+        color: var(--ink);
+      }
+      .mission-text p {
+        font-size: 17px;
+        line-height: 1.7;
+        color: var(--slate);
+        max-width: 480px;
+      }
+      .map-visual {
+        position: relative;
+        background: var(--navy);
+        border-radius: var(--r-xl);
+        height: 400px;
+        overflow: hidden;
+        border: 1px solid var(--border-dark);
+      }
+
+      /* ===== COMMITMENT (dark) ===== */
+      .commit {
+        background: var(--navy);
+        padding: 130px 0;
+        position: relative;
+        overflow: hidden;
+      }
+      .commit::before {
+        content: "";
+        position: absolute;
+        top: -20%;
+        right: -10%;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(
+          circle,
+          rgba(124, 108, 255, 0.22),
+          transparent 65%
+        );
+      }
+      .commit-head {
+        max-width: 680px;
+        margin: 0 auto 60px;
+        text-align: center;
+        position: relative;
+        z-index: 2;
+      }
+      .commit-head h2 {
+        font-size: clamp(32px, 4vw, 50px);
+        color: var(--white);
+        margin-top: 16px;
+      }
+      .commit-head p {
+        color: var(--mist);
+        font-size: 17px;
+        margin-top: 18px;
+        line-height: 1.65;
+      }
+      .commit-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        position: relative;
+        z-index: 2;
+      }
+      @media (max-width: 900px) {
+        .commit-cards {
+          grid-template-columns: 1fr;
+        }
+      }
+      .commit-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid var(--border-dark);
+        border-radius: var(--r-lg);
+        padding: 38px 30px;
+        transition:
+          border-color 0.3s ease,
+          background 0.3s ease,
+          transform 0.3s ease;
+      }
+      .commit-card:hover {
+        background: rgba(255, 255, 255, 0.055);
+        border-color: var(--border-dark-2);
+        transform: translateY(-4px);
+      }
+      .commit-card .cc-num {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        color: var(--cyan-2);
+        letter-spacing: 0.1em;
+      }
+      .commit-card h3 {
+        font-size: 23px;
+        color: var(--white);
+        margin: 16px 0 10px;
+      }
+      .commit-card p {
+        font-size: 14.5px;
+        color: var(--mist);
+        line-height: 1.55;
+      }
+
+      /* ===== GLOBAL REACH ===== */
+      .global {
+        background: linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%);
+        padding: 130px 0;
+        position: relative;
+      }
+      .global-map {
+        position: relative;
+        height: 560px;
+        border-radius: var(--r-xl);
+        background: radial-gradient(
+          ellipse at 50% 40%,
+          rgba(34, 211, 238, 0.08),
+          transparent 60%
+        );
+        border: 1px solid var(--border-dark);
+        overflow: hidden;
+        margin-top: 56px;
+      }
+      .gm-float {
+        position: absolute;
+        padding: 18px 22px;
+        z-index: 5;
+      }
+      .gm-float .fc-label {
+        font-family: var(--font-mono);
+        font-size: 10.5px;
+        color: var(--mist-dim);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      .gm-float .fc-val {
+        font-family: var(--font-display);
+        font-size: 26px;
+        color: var(--white);
+        margin-top: 4px;
+      }
+      .gm-1 {
+        top: 36px;
+        left: 36px;
+      }
+      .gm-2 {
+        bottom: 36px;
+        right: 36px;
+      }
+
+      /* ===== HOW IT WORKS ===== */
+      .how {
+        background: var(--off-white);
+        padding: 130px 0;
+      }
+      .steps-row {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0;
+        position: relative;
+      }
+      @media (max-width: 900px) {
+        .steps-row {
+          grid-template-columns: 1fr;
+          gap: 0;
+        }
+      }
+      .step-item {
+        padding: 0 22px 0 0;
+        position: relative;
+      }
+      .step-item:first-child {
+        padding-left: 0;
+      }
+      .step-top {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 18px;
+      }
+      .step-num {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        color: var(--violet);
+        font-weight: 600;
+      }
+      .step-bar {
+        height: 2px;
+        flex: 1;
+        background: var(--border-light);
+        position: relative;
+        overflow: hidden;
+      }
+      .step-item:last-child .step-bar {
+        display: none;
+      }
+      .step-bar::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        background: linear-gradient(90deg, var(--cyan), var(--violet));
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.8s ease;
+      }
+      .step-item.in .step-bar::after {
+        transform: scaleX(1);
+      }
+      .step-item h3 {
+        font-size: 19px;
+        color: var(--ink);
+        margin-bottom: 10px;
+      }
+      .step-item p {
+        font-size: 14.5px;
+        color: var(--slate);
+        line-height: 1.55;
+      }
+      @media (max-width: 900px) {
+        .step-item {
+          padding: 0 0 34px 0;
+          border-left: 2px solid var(--border-light);
+          padding-left: 24px;
+          margin-left: 8px;
+        }
+        .step-bar {
+          display: none;
+        }
+      }
+
+      /* ===== DEVELOPER ===== */
+      .dev {
+        background: var(--navy);
+        padding: 130px 0;
+      }
+      .dev-grid {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 60px;
+        align-items: center;
+      }
+      @media (max-width: 980px) {
+        .dev-grid {
+          grid-template-columns: 1fr;
+          gap: 44px;
+        }
+      }
+      .code-card {
+        background: #080d1e;
+        border: 1px solid var(--border-dark);
+        border-radius: var(--r-lg);
+        overflow: hidden;
+        box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5);
+      }
+      .code-top {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 14px 18px;
+        border-bottom: 1px solid var(--border-dark);
+      }
+      .code-top .cdot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+      }
+      .code-top .cdot:nth-child(1) {
+        background: #ff5f57;
+      }
+      .code-top .cdot:nth-child(2) {
+        background: #febc2e;
+      }
+      .code-top .cdot:nth-child(3) {
+        background: #28c840;
+      }
+      .code-top .cfile {
+        margin-left: 10px;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        color: var(--mist-dim);
+      }
+      .code-body {
+        padding: 24px;
+        font-family: var(--font-mono);
+        font-size: 13.2px;
+        line-height: 1.85;
+        overflow-x: auto;
+      }
+      .code-body .c-kw {
+        color: var(--violet-2);
+      }
+      .code-body .c-str {
+        color: var(--green);
+      }
+      .code-body .c-fn {
+        color: var(--cyan-2);
+      }
+      .code-body .c-cm {
+        color: var(--mist-dim);
+      }
+      .code-body .c-key {
+        color: #d7def0;
+      }
+
+      .dev-side h2 {
+        font-size: clamp(30px, 3.4vw, 42px);
+        color: var(--white);
+        margin: 14px 0 20px;
+      }
+      .dev-features {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 30px;
+      }
+      .dev-features .feat-item {
+        border-bottom: 1px solid var(--border-dark);
+      }
+      .dev-features .feat-item span {
+        color: var(--mist);
+      }
+      .dev-features .fi-check {
+        background: linear-gradient(135deg, var(--cyan), var(--violet));
+      }
+      .badge-row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 28px;
+      }
+      .badge {
+        font-family: var(--font-mono);
+        font-size: 11.5px;
+        color: var(--cyan-2);
+        border: 1px solid var(--border-dark-2);
+        border-radius: 99px;
+        padding: 7px 14px;
+        background: rgba(34, 211, 238, 0.06);
+      }
+
+      /* ===== ANALYTICS ===== */
+      .analytics {
+        background: var(--off-white);
+        padding: 130px 0;
+      }
+      .dash-preview {
+        background: var(--white);
+        border: 1px solid var(--border-light);
+        border-radius: var(--r-xl);
+        padding: 36px;
+        box-shadow: 0 30px 70px -30px rgba(16, 27, 69, 0.22);
+        margin-top: 56px;
+      }
+      .dp-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 28px;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+      .dp-top h3 {
+        font-size: 19px;
+        color: var(--ink);
+      }
+      .dp-kpis {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-bottom: 28px;
+      }
+      @media (max-width: 820px) {
+        .dp-kpis {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .kpi {
+        background: var(--off-white);
+        border: 1px solid var(--border-light);
+        border-radius: 14px;
+        padding: 18px 20px;
+      }
+      .kpi .k-lbl {
+        font-size: 12.5px;
+        color: var(--slate);
+      }
+      .kpi .k-val {
+        font-family: var(--font-display);
+        font-size: 24px;
+        color: var(--ink);
+        margin-top: 6px;
+      }
+      .kpi .k-val.green {
+        color: #0ea972;
+      }
+      .kpi .k-val.red {
+        color: #dc4c4c;
+      }
+      .dp-body {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr;
+        gap: 20px;
+      }
+      @media (max-width: 900px) {
+        .dp-body {
+          grid-template-columns: 1fr;
+        }
+      }
+      .chart-card,
+      .list-card {
+        background: var(--off-white);
+        border: 1px solid var(--border-light);
+        border-radius: 14px;
+        padding: 22px;
+      }
+      .chart-card .cc-lbl,
+      .list-card .cc-lbl {
+        font-size: 13px;
+        color: var(--slate);
+        margin-bottom: 14px;
+        font-weight: 600;
+      }
+      .msg-list-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--border-light);
+        font-size: 13px;
+      }
+      .msg-list-row:last-child {
+        border-bottom: none;
+      }
+      .msg-list-row .m-to {
+        font-family: var(--font-mono);
+        color: var(--slate);
+      }
+      .msg-list-row .m-stat {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        padding: 3px 9px;
+        border-radius: 99px;
+      }
+      .m-stat.delivered {
+        background: rgba(14, 169, 114, 0.1);
+        color: #0ea972;
+      }
+      .m-stat.pending {
+        background: rgba(251, 191, 36, 0.14);
+        color: #b5860b;
+      }
+
+      /* ===== VISION ===== */
+      .vision {
+        background: var(--navy);
+        padding: 160px 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .vision::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 900px;
+        height: 900px;
+        transform: translate(-50%, -50%);
+        background: radial-gradient(
+          circle,
+          rgba(34, 211, 238, 0.14),
+          transparent 62%
+        );
+      }
+      .vision-inner {
+        position: relative;
+        z-index: 2;
+        max-width: 820px;
+        margin: 0 auto;
+      }
+      .vision h2 {
+        font-size: clamp(34px, 4.4vw, 56px);
+        color: var(--white);
+        margin: 20px 0 26px;
+      }
+      .vision p {
+        font-size: 18px;
+        color: var(--mist);
+        line-height: 1.75;
+      }
+
+      /* ===== FINAL CTA ===== */
+      .final-cta {
+        background: linear-gradient(
+          120deg,
+          #0b1440 0%,
+          #131c52 45%,
+          #1b2166 100%
+        );
+        padding: 110px 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .final-cta::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 700px 400px at 20% 20%,
+            rgba(34, 211, 238, 0.18),
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse 700px 400px at 80% 80%,
+            rgba(124, 108, 255, 0.22),
+            transparent 60%
+          );
+      }
+      .final-cta-inner {
+        position: relative;
+        z-index: 2;
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      .final-cta h2 {
+        font-size: clamp(30px, 3.8vw, 46px);
+        color: var(--white);
+        margin-bottom: 18px;
+      }
+      .final-cta p {
+        color: var(--mist);
+        font-size: 17px;
+        margin-bottom: 38px;
+      }
+      .final-ctas {
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      /* ===== FOOTER ===== */
+      footer {
+        background: var(--navy);
+        border-top: 1px solid var(--border-dark);
+        padding: 80px 0 32px;
+      }
+      .foot-top {
+        display: grid;
+        grid-template-columns: 1.4fr repeat(4, 1fr);
+        gap: 40px;
+        padding-bottom: 56px;
+        border-bottom: 1px solid var(--border-dark);
+      }
+      @media (max-width: 900px) {
+        .foot-top {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 560px) {
+        .foot-top {
+          grid-template-columns: 1fr;
+        }
+      }
+      .foot-brand .logo {
+        margin-bottom: 16px;
+      }
+      .foot-brand p {
+        font-size: 14px;
+        color: var(--mist-dim);
+        max-width: 230px;
+        line-height: 1.5;
+      }
+      .foot-col h4 {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--mist-dim);
+        margin-bottom: 18px;
+      }
+      .foot-col ul {
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+      }
+      .foot-col a {
+        font-size: 14px;
+        color: var(--mist);
+        transition: color 0.2s ease;
+      }
+      .foot-col a:hover {
+        color: var(--cyan-2);
+      }
+      .foot-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 28px;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+      .foot-bottom p {
+        font-size: 13px;
+        color: var(--mist-dim);
+      }
+      .social-row {
+        display: flex;
+        gap: 12px;
+      }
+      .social-row a {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        border: 1px solid var(--border-dark);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--mist);
+        transition:
+          border-color 0.2s ease,
+          color 0.2s ease;
+      }
+      .social-row a:hover {
+        border-color: var(--border-dark-2);
+        color: var(--cyan-2);
+      }
+      .social-row svg {
+        width: 15px;
+        height: 15px;
+      }
+
+      /* ===== LOADER ===== */
+      .loader {
+        position: fixed;
+        inset: 0;
+        z-index: 999;
+        background:
+          radial-gradient(
+            ellipse 900px 600px at 20% 10%,
+            rgba(124, 108, 255, 0.28),
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse 800px 600px at 85% 90%,
+            rgba(34, 211, 238, 0.18),
+            transparent 55%
+          ),
+          var(--navy);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.9s cubic-bezier(0.76, 0, 0.24, 1);
+        will-change: transform;
+        overflow: hidden;
+      }
+      .loader.hide {
+        transform: translateY(-100%);
+      }
+      .loader-net {
+        position: absolute;
+        inset: 0;
+        opacity: 0.5;
+        pointer-events: none;
+      }
+      .loader-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+        z-index: 2;
+      }
+
+      /* Logo pop-in with glow pulse */
+      .loader-logo-wrap {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+      }
+      .loader-logo-wrap::before {
+        content: "";
+        position: absolute;
+        inset: -18px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(34, 211, 238, 0.35),
+          rgba(124, 108, 255, 0.18) 55%,
+          transparent 75%
+        );
+        filter: blur(6px);
+        animation: loaderGlow 1.8s ease-in-out infinite;
+      }
+      .loader-logo {
+        position: relative;
+        z-index: 2;
+        animation: loaderPop 1.1s cubic-bezier(0.16, 1.4, 0.4, 1) both;
+        filter: drop-shadow(0 0 18px rgba(34, 211, 238, 0.45));
+      }
+      @keyframes loaderPop {
+        0% {
+          opacity: 0;
+          transform: scale(0.5) translateY(14px);
+        }
+        60% {
+          opacity: 1;
+          transform: scale(1.08) translateY(0);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1) translateY(0);
+        }
+      }
+      @keyframes loaderGlow {
+        0%,
+        100% {
+          opacity: 0.55;
+          transform: scale(0.92);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.08);
+        }
+      }
+
+      .loader-bar {
+        width: 170px;
+        height: 3px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 99px;
+        overflow: hidden;
+      }
+      .loader-fill {
+        height: 100%;
+        width: 0%;
+        border-radius: 99px;
+        background: linear-gradient(90deg, var(--cyan), var(--violet));
+        animation: loaderFill 1.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+      }
+      @keyframes loaderFill {
+        to {
+          width: 100%;
+        }
+      }
+      .loader-tag {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--mist-dim);
+        opacity: 0;
+        animation: loaderTagIn 0.6s ease 0.3s forwards;
+      }
+      @keyframes loaderTagIn {
+        to {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================= LOADER ================= -->
+    <div class="loader" id="siteLoader">
+      <svg
+        class="loader-net"
+        viewBox="0 0 1440 800"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1">
+          <line x1="80" y1="120" x2="420" y2="260" />
+          <line x1="420" y1="260" x2="760" y2="140" />
+          <line x1="760" y1="140" x2="1120" y2="220" />
+          <line x1="620" y1="480" x2="980" y2="440" />
+        </g>
+      </svg>
+      <div class="loader-inner">
+        <div class="loader-logo-wrap">
+          <img
+            class="loader-logo"
+            src="images/sms.webp"
+            alt="JBISMS"
+            width="220"
+          />
+        </div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+        <span class="loader-tag">Connecting You Instantly</span>
+      </div>
+    </div>
+
+    <!-- ================= NAV ================= -->
+    <header id="siteHeader">
+      <div class="wrap nav">
+        <div class="logo">
+          <span
+            ><img src="images/sms.webp " alt="JBISMS Logo" width="200"
+          /></span>
+        </div>
+        <nav class="nav-links">
+          <a href="#solutions">Home</a>
+          <a href="#why">About Us</a>
+          <a href="#developers">Products</a>
+          <a href="#global">Solutions</a>
+          <a href="#how">Real-Time Messaging</a>
+        </nav>
+        <div class="nav-cta">
+          <a href="#" class="btn btn-ghost-dark">Talk to Sales</a>
+          <a href="#" class="btn btn-primary">Get Started</a>
+        </div>
+        <button
+          class="nav-mobile-toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <nav class="mobile-menu" id="mobileMenu">
+      <div class="mm-head">
+        <button class="mm-close" id="menuClose" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path
+              d="M18 6L6 18M6 6l12 12"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+      <a href="#solutions">Home</a>
+      <a href="#why">About Us</a>
+      <a href="#developers">Products</a>
+      <a href="#global">Solutions</a>
+      <a href="#how">Real-Time Messaging</a>
+      <div class="mm-ctas">
+        <a href="#" class="btn btn-ghost-dark">Talk to Sales</a>
+        <a href="#" class="btn btn-primary">Get Started</a>
+      </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="heroSection">
+      <svg
+        class="hero-net"
+        viewBox="0 0 1440 800"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="netGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#22D3EE" />
+            <stop offset="1" stop-color="#7C6CFF" />
+          </linearGradient>
+        </defs>
+        <g stroke="url(#netGrad)" stroke-opacity="0.18" stroke-width="1">
+          <line x1="80" y1="120" x2="420" y2="260" />
+          <line x1="420" y1="260" x2="760" y2="140" />
+          <line x1="760" y1="140" x2="1120" y2="220" />
+          <line x1="1120" y1="220" x2="1380" y2="90" />
+          <line x1="420" y1="260" x2="620" y2="480" />
+          <line x1="620" y1="480" x2="980" y2="440" />
+          <line x1="980" y1="440" x2="1240" y2="560" />
+          <line x1="120" y1="480" x2="620" y2="480" />
+        </g>
+        <g fill="#22D3EE">
+          <circle cx="80" cy="120" r="2.5" />
+          <circle cx="420" cy="260" r="2.5" />
+          <circle cx="760" cy="140" r="2.5" />
+          <circle cx="1120" cy="220" r="2.5" />
+          <circle cx="1380" cy="90" r="2.5" />
+          <circle cx="620" cy="480" r="2.5" />
+          <circle cx="980" cy="440" r="2.5" />
+          <circle cx="1240" cy="560" r="2.5" />
+          <circle cx="120" cy="480" r="2.5" />
+        </g>
+      </svg>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Enterprise SMS &amp; Messaging Platform</span>
+          <h1>
+            Smart Messaging Smart Business <span class="grad">Solutions</span>
+          </h1>
+          <p class="sub">
+            Streamline communication with versatile SMS solutions, from bulk
+            campaigns to secure OTPs, designed to engage customers, boost
+            efficiency, and support your business growth effortlessly.
+          </p>
+          <div class="hero-ctas">
+            <a href="#" class="btn btn-primary">Get Started</a>
+            <a href="#solutions" class="btn btn-ghost-dark"
+              >Explore Solutions</a
+            >
+          </div>
+          <div class="trust-line">
+            <span>99.9% Delivery Reliability</span><span class="dot"></span>
+            <span>Global Reach</span><span class="dot"></span>
+            <span>Enterprise Security</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="dash-card dash-main">
+            <div class="label">SMS Sent</div>
+            <div class="big-num">+1,250,000 <span class="up">▲ live</span></div>
+            <div class="msg-feed" id="msgFeed">
+              <div class="msg-row" style="animation-delay: 0.1s">
+                <div class="ico">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 4v16m0 0l-5-5m5 5l5-5"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+                <div class="txt">Your verification code is 482931</div>
+                <div class="check">✓ Verified</div>
+              </div>
+              <div class="msg-row" style="animation-delay: 0.3s">
+                <div class="ico">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M3 6l9 6 9-6M4 5h16v14H4z"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="txt">Your order #JB1245 has been shipped.</div>
+                <div class="check">✓ Delivered</div>
+              </div>
+              <div class="msg-row" style="animation-delay: 0.5s">
+                <div class="ico">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M12 7v5l3 3"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+                <div class="txt">
+                  Your appointment is confirmed for 10:30 AM.
+                </div>
+                <div class="check">✓ Sent</div>
+              </div>
+              <div class="msg-row" style="animation-delay: 0.7s">
+                <div class="ico">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 2l2.4 7.4H22l-6 4.4 2.3 7.2L12 16.6l-6.3 4.4 2.3-7.2-6-4.4h7.6z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="txt">
+                  Payment of $250 was successfully received.
+                </div>
+                <div class="check">✓ Delivered</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-card float-card float-1">
+            <div class="fc-label">Uptime</div>
+            <div class="fc-val">99.99%</div>
+          </div>
+
+          <div class="dash-card float-card float-2">
+            <div class="status-row">
+              <span>API Latency</span><span class="ok">42ms</span>
+            </div>
+            <div class="status-row">
+              <span>Delivery Rate</span><span class="ok">99.4%</span>
+            </div>
+            <div class="status-row">
+              <span>Active Routes</span><span class="ok">312</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-cell">
+            <div class="num">
+              <span class="grad" data-count="1" data-suffix="B+">0</span>
+            </div>
+            <div class="lbl">Messages Delivered</div>
+          </div>
+          <div class="stat-cell">
+            <div class="num">
+              <span class="grad" data-count="99.9" data-suffix="%">0</span>
+            </div>
+            <div class="lbl">Delivery Reliability</div>
+          </div>
+          <div class="stat-cell">
+            <div class="num">
+              <span class="grad" data-count="190" data-suffix="+">0</span>
+            </div>
+            <div class="lbl">Countries Covered</div>
+          </div>
+          <div class="stat-cell">
+            <div class="num"><span class="grad">24/7</span></div>
+            <div class="lbl">Platform Availability</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOLUTIONS ================= -->
+    <section class="sec-white" id="solutions">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Solutions</span>
+          <h2>Messaging Services Tailored to Your Needs</h2>
+          <p>
+            From authentication to full-scale campaigns, JBISMS gives you the
+            messaging infrastructure to reach every customer, everywhere.
+          </p>
+        </div>
+        <div class="sol-grid">
+          <div class="sol-card reveal">
+            <div class="sol-icn">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Bulk SMS</h3>
+            <p>
+              Send thousands of messages instantly with powerful targeting and
+              scheduling tools. Monitor delivery rates and campaign performance
+              in real time for maximum impact.
+            </p>
+          </div>
+          <div class="sol-card reveal">
+            <div class="sol-icn">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Transactional SMS</h3>
+            <p>
+              Deliver essential, time-sensitive updates like order
+              confirmations, account alerts, and payment notifications —
+              ensuring your customers always stay informed.
+            </p>
+          </div>
+          <div class="sol-card reveal">
+            <div class="sol-icn">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 12l2 2 4-4"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Promotional SMS</h3>
+            <p>
+              Drive engagement and sales with targeted offers, discounts, and
+              event reminders. Reach your audience directly on their mobile
+              devices.
+            </p>
+          </div>
+          <div class="sol-card reveal">
+            <div class="sol-icn">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M23 6l-9.5 9.5-5-5L1 18"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M17 6h6v6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>OTP &amp; Verification</h3>
+            <p>
+              Secure your transactions and logins with instant, one-time
+              passwords. Fast, reliable delivery for safe and seamless
+              authentication.
+            </p>
+          </div>
+          <div class="sol-card reveal">
+            <div class="sol-icn">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M13.7 21a2 2 0 01-3.4 0"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>SMS API Integration</h3>
+            <p>
+              Integrate our SMS gateway with your website, mobile app, or CRM to
+              automate notifications, alerts, and updates effortlessly.
+            </p>
+          </div>
+          <div class="sol-card reveal">
+            <div class="sol-icn">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M16 18l6-6-6-6M8 6l-6 6 6 6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>International Messaging</h3>
+            <p>
+              Integrate our SMS gateway with your website, mobile app, or CRM to
+              automate notifications, alerts, and updates effortlessly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY JBISMS ================= -->
+    <section class="sec-light" id="why">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">The Platform</span>
+          <h2>Built For Speed. Designed For Scale.</h2>
+        </div>
+        <div class="why-grid">
+          <div class="flow-card reveal">
+            <div class="flow-steps">
+              <div class="flow-node">
+                <span class="fn-dot"></span><span>Your Application</span>
+              </div>
+              <div class="flow-line"></div>
+              <div class="flow-node">
+                <span class="fn-dot"></span><span>JBISMS</span>
+              </div>
+              <div class="flow-line"></div>
+              <div class="flow-node">
+                <span class="fn-dot"></span><span>Global Network</span>
+              </div>
+              <div class="flow-line"></div>
+              <div class="flow-node">
+                <span class="fn-dot"></span><span>Customer</span>
+              </div>
+            </div>
+          </div>
+          <div class="feat-list reveal">
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Lightning-fast delivery</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Enterprise-grade infrastructure</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Global SMS coverage</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Secure messaging</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Scalable architecture</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Real-time delivery reports</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Developer-friendly API</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>24/7 reliability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MISSION ================= -->
+    <section class="mission">
+      <div class="wrap mission-grid">
+        <div class="mission-text reveal">
+          <span class="eyebrow">What Drives Us</span>
+          <h2>Our Mission</h2>
+          <p>
+            To empower businesses with advanced, scalable, and affordable SMS
+            solutions that deliver messages with precision, speed, and global
+            reach—helping them build stronger relationships with their
+            customers.
+          </p>
+        </div>
+        <div class="map-visual reveal" id="missionMap"></div>
+      </div>
+    </section>
+
+    <!-- ================= COMMITMENT ================= -->
+    <section class="commit">
+      <div class="wrap">
+        <div class="commit-head reveal">
+          <span class="eyebrow" style="color: var(--cyan-2)"
+            >Our Commitment</span
+          >
+          <h2>Every Message Represents Your Brand.</h2>
+          <p>
+            We're more than just a messaging provider—we're your communication
+            partner. Every message you send through us carries your brand's
+            reputation, so we ensure it's delivered accurately, securely, and on
+            time.
+          </p>
+        </div>
+        <div class="commit-cards">
+          <div class="commit-card reveal">
+            <h3>Reliable</h3>
+            <p>Messages delivered when they matter.</p>
+          </div>
+          <div class="commit-card reveal">
+            <h3>Secure</h3>
+            <p>Built with enterprise-grade security.</p>
+          </div>
+          <div class="commit-card reveal">
+            <h3>Precise</h3>
+            <p>Accurate delivery with real-time visibility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GLOBAL REACH ================= -->
+    <section class="global" id="global">
+      <div class="wrap">
+        <div
+          class="sec-head on-dark center reveal"
+          style="max-width: 640px; margin-left: auto; margin-right: auto"
+        >
+          <span class="eyebrow">Global Reach</span>
+          <h2>One Platform. A World of Customers.</h2>
+        </div>
+        <div class="global-map reveal" id="worldMap">
+          <div class="dash-card gm-float gm-1">
+            <div class="fc-label">Global Delivery</div>
+            <div class="fc-val">190+ Countries</div>
+          </div>
+          <div class="dash-card gm-float gm-2">
+            <div class="fc-label">Messages Delivered</div>
+            <div class="fc-val">1,250,000+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">How It Works</span>
+          <h2>From Integration To Delivery In Four Steps</h2>
+        </div>
+        <div class="steps-row">
+          <div class="step-item reveal">
+            <div class="step-top">
+              <span class="step-num">01</span>
+              <div class="step-bar"></div>
+            </div>
+            <h3>Connect</h3>
+            <p>Integrate JBISMS using our powerful SMS API.</p>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-top">
+              <span class="step-num">02</span>
+              <div class="step-bar"></div>
+            </div>
+            <h3>Create</h3>
+            <p>Build campaigns, notifications or verification flows.</p>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-top">
+              <span class="step-num">03</span>
+              <div class="step-bar"></div>
+            </div>
+            <h3>Send</h3>
+            <p>Deliver messages instantly to your customers.</p>
+          </div>
+          <div class="step-item reveal">
+            <div class="step-top">
+              <span class="step-num">04</span>
+              <div class="step-bar"></div>
+            </div>
+            <h3>Track</h3>
+            <p>Monitor delivery performance in real time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DEVELOPER ================= -->
+    <section class="dev" id="developers">
+      <div class="wrap dev-grid">
+        <div class="code-card reveal">
+          <div class="code-top">
+            <span class="cdot"></span><span class="cdot"></span
+            ><span class="cdot"></span>
+            <span class="cfile">send-message.js</span>
+          </div>
+          <div class="code-body">
+            <span class="c-kw">const</span> <span class="c-key">jbisms</span> =
+            <span class="c-fn">require</span>(<span class="c-str"
+              >'jbisms-sdk'</span
+            >);<br /><br /><span class="c-kw">const</span>
+            <span class="c-key">client</span> = <span class="c-kw">new</span>
+            <span class="c-fn">jbisms.Client</span>({<br />&nbsp;&nbsp;apiKey:
+            <span class="c-str">'sk_live_••••••••••'</span
+            ><br />});<br /><br /><span class="c-cm"
+              >// Send a transactional message</span
+            ><br /><span class="c-key">client</span>.<span class="c-key"
+              >messages</span
+            >.<span class="c-fn">send</span>({<br />&nbsp;&nbsp;to:
+            <span class="c-str">'+15550123456'</span>,<br />&nbsp;&nbsp;from:
+            <span class="c-str">'JBISMS'</span>,<br />&nbsp;&nbsp;body:
+            <span class="c-str">'Your order #JB1245 has shipped.'</span
+            ><br />}).<span class="c-fn">then</span>(<span class="c-key"
+              >res</span
+            >
+            =&gt; {<br />&nbsp;&nbsp;<span class="c-key">console</span>.<span
+              class="c-fn"
+              >log</span
+            >(<span class="c-key">res</span>.status);
+            <span class="c-cm">// "delivered"</span><br />});
+          </div>
+        </div>
+        <div class="dev-side reveal">
+          <span class="eyebrow" style="color: var(--cyan-2)"
+            >For Developers</span
+          >
+          <h2>Powerful Messaging. Simple API.</h2>
+          <div class="dev-features">
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>REST API</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Easy integration</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Delivery webhooks</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Real-time status</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Secure authentication</span>
+            </div>
+            <div class="feat-item">
+              <span class="fi-check"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M5 12l5 5L20 6"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg></span
+              ><span>Detailed API documentation</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-ghost-dark">Explore API Documentation</a>
+          <div class="badge-row">
+            <span class="badge">REST API</span>
+            <span class="badge">JSON</span>
+            <span class="badge">Webhooks</span>
+            <span class="badge">Secure</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ANALYTICS ================= -->
+    <section class="analytics">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Analytics</span>
+          <h2>See Every Message, In Real Time</h2>
+          <p>
+            A live view into delivery performance, campaign results and
+            geographic reach.
+          </p>
+        </div>
+        <div class="dash-preview reveal">
+          <div class="dp-top">
+            <h3>Delivery Overview</h3>
+            <span
+              class="badge"
+              style="
+                color: #0ea972;
+                border-color: rgba(14, 169, 114, 0.3);
+                background: rgba(14, 169, 114, 0.08);
+              "
+              >● Live</span
+            >
+          </div>
+          <div class="dp-kpis">
+            <div class="kpi">
+              <div class="k-lbl">Messages Sent</div>
+              <div class="k-val">842,150</div>
+            </div>
+            <div class="kpi">
+              <div class="k-lbl">Delivered</div>
+              <div class="k-val green">831,940</div>
+            </div>
+            <div class="kpi">
+              <div class="k-lbl">Failed</div>
+              <div class="k-val red">10,210</div>
+            </div>
+            <div class="kpi">
+              <div class="k-lbl">Delivery Rate</div>
+              <div class="k-val green">98.8%</div>
+            </div>
+          </div>
+          <div class="dp-body">
+            <div class="chart-card">
+              <div class="cc-lbl">Delivery Trend — Last 7 Days</div>
+              <svg viewBox="0 0 500 160" width="100%" height="160">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.28" />
+                    <stop offset="1" stop-color="#22D3EE" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <polyline
+                  points="0,120 70,95 140,105 210,60 280,75 350,35 420,50 500,20"
+                  fill="none"
+                  stroke="#22D3EE"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <polygon
+                  points="0,120 70,95 140,105 210,60 280,75 350,35 420,50 500,20 500,160 0,160"
+                  fill="url(#chartFill)"
+                />
+              </svg>
+            </div>
+            <div class="list-card">
+              <div class="cc-lbl">Recent Messages</div>
+              <div class="msg-list-row">
+                <span class="m-to">+1 555 •••456</span
+                ><span class="m-stat delivered">Delivered</span>
+              </div>
+              <div class="msg-list-row">
+                <span class="m-to">+44 7•• •••812</span
+                ><span class="m-stat delivered">Delivered</span>
+              </div>
+              <div class="msg-list-row">
+                <span class="m-to">+92 3•• •••204</span
+                ><span class="m-stat pending">Pending</span>
+              </div>
+              <div class="msg-list-row">
+                <span class="m-to">+61 4•• •••931</span
+                ><span class="m-stat delivered">Delivered</span>
+              </div>
+              <div class="msg-list-row">
+                <span class="m-to">+971 5• •••117</span
+                ><span class="m-stat delivered">Delivered</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="final-cta">
+      <div class="wrap final-cta-inner reveal">
+        <h2>Ready to Transform the Way You Communicate?</h2>
+        <p>
+          Connect with your customers faster, smarter and more reliably with
+          JBISMS.
+        </p>
+        <div class="final-ctas">
+          <a href="#" class="btn btn-light">Start Messaging</a>
+          <a href="#" class="btn btn-ghost-dark">Talk to Our Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-top">
+          <div class="foot-brand">
+            <div class="logo">
+              <span class="mark"
+                ><img src="images/sms.png" alt="JBISMS Logo"
+              /></span>
+              JBISMS
+            </div>
+            <p>Reliable messaging. Global reach. Trusted communication.</p>
+          </div>
+          <div class="foot-col">
+            <h4>Solutions</h4>
+            <ul>
+              <li><a href="#solutions">Bulk SMS</a></li>
+              <li><a href="#solutions">Transactional SMS</a></li>
+              <li><a href="#solutions">OTP</a></li>
+              <li><a href="#solutions">Marketing SMS</a></li>
+              <li><a href="#developers">SMS API</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#why">About Us</a></li>
+              <li><a href="#">Our Mission</a></li>
+              <li><a href="#">Our Vision</a></li>
+              <li><a href="#">Our Commitment</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>Developers</h4>
+            <ul>
+              <li><a href="#developers">API Documentation</a></li>
+              <li><a href="#developers">API Reference</a></li>
+              <li><a href="#developers">Developer Resources</a></li>
+              <li><a href="#">Status</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Contact Support</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <p>© 2026 JBISMS. All rights reserved.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Twitter"
+              ><svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M23 4.5s-.7 1.3-2.1 2c.7-1.1.9-2 1.1-3.1-.8.6-1.8 1-2.7 1.2C18.5 3.7 17.3 3 16 3c-2.4 0-4.3 2.2-3.8 4.5C8.4 7.3 5.1 5.5 3 2.9c-.9 1.5-.4 3.5 1 4.5-.7 0-1.3-.2-1.9-.5 0 1.7 1.2 3.2 2.9 3.5-.5.1-1.1.2-1.7.1.5 1.4 1.9 2.5 3.5 2.5-1.5 1.1-3.3 1.7-5.1 1.5 1.7 1.1 3.8 1.7 6 1.7 7.3 0 11.3-6.1 11.1-11.5.8-.5 1.5-1.2 2-2.1z"
+                  stroke="currentColor"
+                  stroke-width="1.3"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <a href="#" aria-label="LinkedIn"
+              ><svg viewBox="0 0 24 24" fill="none">
+                <rect
+                  x="3"
+                  y="9"
+                  width="4"
+                  height="12"
+                  stroke="currentColor"
+                  stroke-width="1.3"
+                />
+                <circle
+                  cx="5"
+                  cy="4.5"
+                  r="2"
+                  stroke="currentColor"
+                  stroke-width="1.3"
+                />
+                <path
+                  d="M11 9v12M11 13c0-2.2 1.8-4 4-4s4 1.8 4 4v8"
+                  stroke="currentColor"
+                  stroke-width="1.3"
+                  stroke-linecap="round"
+                /></svg
+            ></a>
+            <a href="#" aria-label="GitHub"
+              ><svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.3-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7 1 .7 2v2.9c0 .3.2.6.7.5A10 10 0 0012 2z"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        // ===== loader (fixed-duration, no dependency on window.load timing) =====
+        const loader = document.getElementById("siteLoader");
+        if (loader) {
+          document.body.style.overflow = "hidden";
+          setTimeout(() => {
+            loader.classList.add("hide");
+            document.body.style.overflow = "";
+            const hero = document.getElementById("heroSection");
+            if (hero) hero.classList.add("entered");
+            setTimeout(() => loader.remove(), 950);
+          }, 1800);
+        } else {
+          const hero = document.getElementById("heroSection");
+          if (hero) hero.classList.add("entered");
+        }
+
+        // ===== header scroll state =====
+        const header = document.getElementById("siteHeader");
+        window.addEventListener(
+          "scroll",
+          () => {
+            header.classList.toggle("scrolled", window.scrollY > 20);
+          },
+          { passive: true },
+        );
+
+        // ===== mobile hamburger menu =====
+        const navToggle = document.getElementById("navToggle");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuOverlay = document.getElementById("menuOverlay");
+        const menuClose = document.getElementById("menuClose");
+
+        function closeMenu() {
+          navToggle.classList.remove("active");
+          mobileMenu.classList.remove("open");
+          menuOverlay.classList.remove("open");
+          document.body.style.overflow = "";
+        }
+        function openMenu() {
+          navToggle.classList.add("active");
+          mobileMenu.classList.add("open");
+          menuOverlay.classList.add("open");
+          document.body.style.overflow = "hidden";
+        }
+        if (navToggle) {
+          navToggle.addEventListener("click", () => {
+            navToggle.classList.contains("active") ? closeMenu() : openMenu();
+          });
+          menuOverlay.addEventListener("click", closeMenu);
+          menuClose.addEventListener("click", closeMenu);
+          mobileMenu
+            .querySelectorAll("a")
+            .forEach((a) => a.addEventListener("click", closeMenu));
+          window.addEventListener("resize", () => {
+            if (window.innerWidth > 980) closeMenu();
+          });
+        }
+
+        // ===== reveal on scroll =====
+        const revealEls = document.querySelectorAll(".reveal, .step-item");
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { threshold: 0.15 },
+        );
+        revealEls.forEach((el) => io.observe(el));
+
+        // ===== animated counters =====
+        const counters = document.querySelectorAll("[data-count]");
+        const countIO = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                const el = e.target;
+                const target = parseFloat(el.getAttribute("data-count"));
+                const suffix = el.getAttribute("data-suffix") || "";
+                const isDecimal = target % 1 !== 0;
+                let cur = 0;
+                const dur = 1400;
+                const start = performance.now();
+                function tick(now) {
+                  const p = Math.min(1, (now - start) / dur);
+                  const eased = 1 - Math.pow(1 - p, 3);
+                  cur = target * eased;
+                  el.textContent =
+                    (isDecimal ? cur.toFixed(1) : Math.round(cur)) + suffix;
+                  if (p < 1) requestAnimationFrame(tick);
+                }
+                requestAnimationFrame(tick);
+                countIO.unobserve(el);
+              }
+            });
+          },
+          { threshold: 0.5 },
+        );
+        counters.forEach((c) => countIO.observe(c));
+
+        // ===== message feed loop (hero) — smooth FLIP reorder =====
+        const feed = document.getElementById("msgFeed");
+        if (feed) {
+          setInterval(() => {
+            const rows = Array.from(feed.children);
+            const movedEl = rows[0];
+            if (!movedEl) return;
+
+            // 1. record current (First) positions of the rows that will SHIFT (everything except the moved one)
+            const staying = rows.slice(1);
+            const firstRects = staying.map((el) => el.getBoundingClientRect());
+
+            // 2. move the row to the end (Last)
+            feed.appendChild(movedEl);
+
+            // 3. Invert: offset the staying rows back to where they were, instantly
+            staying.forEach((el, i) => {
+              const oldRect = firstRects[i];
+              const newRect = el.getBoundingClientRect();
+              const deltaY = oldRect.top - newRect.top;
+              el.style.transition = "none";
+              el.style.transform = deltaY ? `translateY(${deltaY}px)` : "";
+            });
+
+            // 4. Play: next frame, animate the staying rows back to natural position
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => {
+                staying.forEach((el) => {
+                  el.style.transition = "transform .7s cubic-bezier(.4,0,.2,1)";
+                  el.style.transform = "";
+                });
+              });
+            });
+
+            // 5. the moved row gets a clean, independent fade-in (no transform conflicts)
+            movedEl.style.transition = "none";
+            movedEl.style.transform = "";
+            movedEl.style.animation = "none";
+            void movedEl.offsetWidth;
+            movedEl.style.animation = "msgIn 1.1s ease forwards";
+
+            // 6. cleanup inline styles once settled
+            setTimeout(() => {
+              staying.forEach((el) => {
+                el.style.transition = "";
+                el.style.transform = "";
+              });
+            }, 750);
+          }, 4200);
+        }
+
+        // ===== signal network builder (reusable) =====
+        function buildSignalMap(container, opts) {
+          if (!container) return;
+          const w = container.clientWidth || 800;
+          const h = container.clientHeight || 400;
+          const nodes = opts.nodes;
+          const svgNS = "http://www.w3.org/2000/svg";
+          const svg = document.createElementNS(svgNS, "svg");
+          svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+          svg.setAttribute("width", "100%");
+          svg.setAttribute("height", "100%");
+          svg.style.position = "absolute";
+          svg.style.inset = "0";
+
+          const defs = document.createElementNS(svgNS, "defs");
+          const grad = document.createElementNS(svgNS, "linearGradient");
+          grad.setAttribute("id", opts.id + "grad");
+          grad.setAttribute("x1", "0");
+          grad.setAttribute("y1", "0");
+          grad.setAttribute("x2", "1");
+          grad.setAttribute("y2", "1");
+          const s1 = document.createElementNS(svgNS, "stop");
+          s1.setAttribute("offset", "0");
+          s1.setAttribute("stop-color", "#22D3EE");
+          const s2 = document.createElementNS(svgNS, "stop");
+          s2.setAttribute("offset", "1");
+          s2.setAttribute("stop-color", "#7C6CFF");
+          grad.appendChild(s1);
+          grad.appendChild(s2);
+          defs.appendChild(grad);
+          svg.appendChild(defs);
+
+          const linesGroup = document.createElementNS(svgNS, "g");
+          const pulseGroup = document.createElementNS(svgNS, "g");
+          const nodesGroup = document.createElementNS(svgNS, "g");
+
+          const pts = nodes.map((n) => [n[0] * w, n[1] * h]);
+          const edges = opts.edges;
+
+          edges.forEach(([a, b]) => {
+            const [x1, y1] = pts[a];
+            const [x2, y2] = pts[b];
+            const line = document.createElementNS(svgNS, "line");
+            line.setAttribute("x1", x1);
+            line.setAttribute("y1", y1);
+            line.setAttribute("x2", x2);
+            line.setAttribute("y2", y2);
+            line.setAttribute("stroke", `url(#${opts.id}grad)`);
+            line.setAttribute("stroke-opacity", "0.28");
+            line.setAttribute("stroke-width", "1.2");
+            linesGroup.appendChild(line);
+
+            const dot = document.createElementNS(svgNS, "circle");
+            dot.setAttribute("r", "2.6");
+            dot.setAttribute("fill", "#5EEAFF");
+            const dur = (3 + Math.random() * 3).toFixed(2);
+            const delay = (Math.random() * 3).toFixed(2);
+            const animMotion = document.createElementNS(svgNS, "animateMotion");
+            animMotion.setAttribute("dur", dur + "s");
+            animMotion.setAttribute("repeatCount", "indefinite");
+            animMotion.setAttribute("begin", delay + "s");
+            animMotion.setAttribute("path", `M${x1},${y1} L${x2},${y2}`);
+            dot.appendChild(animMotion);
+            const animOpacity = document.createElementNS(svgNS, "animate");
+            animOpacity.setAttribute("attributeName", "opacity");
+            animOpacity.setAttribute("values", "0;1;1;0");
+            animOpacity.setAttribute("dur", dur + "s");
+            animOpacity.setAttribute("repeatCount", "indefinite");
+            animOpacity.setAttribute("begin", delay + "s");
+            dot.appendChild(animOpacity);
+            pulseGroup.appendChild(dot);
+          });
+
+          pts.forEach(([x, y], i) => {
+            const c = document.createElementNS(svgNS, "circle");
+            c.setAttribute("cx", x);
+            c.setAttribute("cy", y);
+            c.setAttribute("r", nodes[i][2] || 3.5);
+            c.setAttribute("fill", "#22D3EE");
+            c.setAttribute("opacity", "0.9");
+            nodesGroup.appendChild(c);
+            const ring = document.createElementNS(svgNS, "circle");
+            ring.setAttribute("cx", x);
+            ring.setAttribute("cy", y);
+            ring.setAttribute("r", (nodes[i][2] || 3.5) + 4);
+            ring.setAttribute("fill", "none");
+            ring.setAttribute("stroke", "#22D3EE");
+            ring.setAttribute("stroke-opacity", "0.35");
+            nodesGroup.appendChild(ring);
+          });
+
+          svg.appendChild(linesGroup);
+          svg.appendChild(pulseGroup);
+          svg.appendChild(nodesGroup);
+          container.style.position = container.style.position || "relative";
+          container.appendChild(svg);
+        }
+
+        buildSignalMap(document.getElementById("missionMap"), {
+          id: "mission",
+          nodes: [
+            [0.12, 0.25, 4],
+            [0.32, 0.6, 3],
+            [0.5, 0.3, 5],
+            [0.68, 0.55, 3],
+            [0.85, 0.22, 4],
+            [0.4, 0.82, 3],
+            [0.75, 0.8, 3],
+          ],
+          edges: [
+            [0, 2],
+            [2, 1],
+            [2, 4],
+            [1, 3],
+            [3, 4],
+            [1, 5],
+            [3, 6],
+          ],
+        });
+
+        buildSignalMap(document.getElementById("worldMap"), {
+          id: "world",
+          nodes: [
+            [0.14, 0.32, 5],
+            [0.28, 0.62, 3],
+            [0.46, 0.28, 5],
+            [0.52, 0.55, 3],
+            [0.62, 0.24, 5],
+            [0.74, 0.42, 4],
+            [0.86, 0.68, 5],
+            [0.5, 0.8, 3],
+          ],
+          edges: [
+            [0, 2],
+            [2, 4],
+            [4, 5],
+            [5, 6],
+            [2, 3],
+            [3, 6],
+            [0, 1],
+            [1, 3],
+            [3, 7],
+            [4, 6],
+          ],
+        });
+      })();
+    </script>
+  </body>
+</html>
